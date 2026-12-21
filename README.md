@@ -123,6 +123,7 @@ Developers skip most ads, block many of them, and trust what their peers read. T
 
 ## See Also
 
+- [Software Engineering Newsletters](https://b2binfluencer.marketing/newsletters/topic/software-engineering/) - Directory of developer newsletters with publication schedules and past sponsors.
 - [Awesome Developer Marketing](https://github.com/dailydotdev/awesome-developer-marketing#readme) - Tools, platforms, and resources for marketing to software developers.
 - [Awesome Developer Essentials](https://github.com/dailydotdev/awesome-developer-essentials#readme) - Staying informed, productive, and growing as a software developer.
 - [Awesome Dev Marketing](https://github.com/marketinguys/awesome-dev-marketing#readme) - Community list of developer marketing resources.
